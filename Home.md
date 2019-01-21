@@ -1,0 +1,1 @@
+Hello 🙂 vickylim.com is a personal website I have wanted to build for a long time. I am new to using GitHub to host my pages, and this wiki is an attempt to document my progress.
